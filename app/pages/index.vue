@@ -4,7 +4,7 @@ const statusRef = ref<number | null>(null)
 const errorRef = ref<string | null>(null)
 
 try {
-  const res = await $fetch('https://example.com/', {
+  const res = await $fetch('http://localhost:3000/api/hello', {
     method: 'GET',
   })
   console.log("res", res)
@@ -14,7 +14,7 @@ try {
   // 実際のステータスコードを取得
   if (error.response?.status) {
     statusRef.value = error.response.status
-    errorRef.value = `CORS Error but actual status: ${error.response.status}`
+    errorRef.value = ` ${error.response.status}`
   } else if (error.status) {
     statusRef.value = error.status
     errorRef.value = `Network Error but status: ${error.status}`

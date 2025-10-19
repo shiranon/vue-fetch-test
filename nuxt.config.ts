@@ -9,5 +9,6 @@ export default defineNuxtConfig({
   },
   nitro: {
     sourceMap: true
-  }
+  },
+  ssr: false,
 })

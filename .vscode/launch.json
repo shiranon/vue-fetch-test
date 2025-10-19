@@ -9,14 +9,17 @@
       "request": "launch",
       "name": "Nuxt.js Debug (Launch)",
       "url": "http://localhost:3000",
-      "webRoot": "${workspaceFolder}",
+      "webRoot": "${workspaceFolder}/app",
       "sourceMapPathOverrides": {
         "webpack:///./*": "${webRoot}/*",
         "webpack:///src/*": "${webRoot}/*",
-        "webpack:///./~/*": "${webRoot}/node_modules/*",
-        "webpack:///./app/*": "${webRoot}/app/*",
-        "webpack:///./pages/*": "${webRoot}/app/pages/*",
-        "webpack:///./components/*": "${webRoot}/app/components/*"
+        "webpack:///./~/*": "${webRoot}/../node_modules/*",
+        "webpack:///./pages/*": "${webRoot}/pages/*",
+        "webpack:///./components/*": "${webRoot}/components/*",
+        "webpack:///./pages/index.vue": "${webRoot}/pages/index.vue",
+        "webpack:///./_nuxt/pages/index.vue": "${webRoot}/pages/index.vue",
+        "webpack:///./http://localhost:3000/_nuxt/pages/index.vue": "${webRoot}/pages/index.vue",
+        "webpack:///./app/pages/index.vue": "${webRoot}/pages/index.vue"
       },
       "runtimeArgs": [
         "--disable-web-security",
@@ -29,14 +32,17 @@
       "request": "attach",
       "name": "Nuxt.js Debug (Attach)",
       "port": 9222,
-      "webRoot": "${workspaceFolder}",
+      "webRoot": "${workspaceFolder}/app",
       "sourceMapPathOverrides": {
         "webpack:///./*": "${webRoot}/*",
         "webpack:///src/*": "${webRoot}/*",
-        "webpack:///./~/*": "${webRoot}/node_modules/*",
-        "webpack:///./app/*": "${webRoot}/app/*",
-        "webpack:///./pages/*": "${webRoot}/app/pages/*",
-        "webpack:///./components/*": "${webRoot}/app/components/*"
+        "webpack:///./~/*": "${webRoot}/../node_modules/*",
+        "webpack:///./pages/*": "${webRoot}/pages/*",
+        "webpack:///./components/*": "${webRoot}/components/*",
+        "webpack:///./pages/index.vue": "${webRoot}/pages/index.vue",
+        "webpack:///./_nuxt/pages/index.vue": "${webRoot}/pages/index.vue",
+        "webpack:///./http://localhost:3000/_nuxt/pages/index.vue": "${webRoot}/pages/index.vue",
+        "webpack:///./app/pages/index.vue": "${webRoot}/pages/index.vue"
       }
     }
   ]
